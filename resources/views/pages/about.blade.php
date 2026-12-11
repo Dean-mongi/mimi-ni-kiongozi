@@ -17,7 +17,7 @@
 
 <section class="container identity-section about-identity">
     <div><p class="eyebrow">Meaning of the name</p><h2>Mimi ni Kiongozi.<br><em>I am a leader.</em></h2><p>Mimi ni Kiongozi is a Swahili phrase meaning “I Am a Leader.” It reflects self-belief, responsibility, and the idea that leadership begins with oneself.</p><div class="value-tags"><span>Integrity</span><span>Equality</span><span>Care</span><span>Sustainability</span></div></div>
-    <figure class="logo-photo"><img src="{{ asset('images/brand-logo.png') }}" alt="Mimi Ni Kiongozi logo with the motto Kila Mtu ni Kiongozi" loading="lazy"><figcaption>Our name. Our belief. Our shared purpose.</figcaption></figure>
+    <figure class="logo-photo"><img src="{{ asset('images/brand-logo.png') }}" alt="Mimi Ni Kiongozi logo with the motto Kila Mtu ni Kiongozi" width="564" height="548" loading="lazy" decoding="async"><figcaption>Our name. Our belief. Our shared purpose.</figcaption></figure>
 </section>
 
 <section class="about-band">

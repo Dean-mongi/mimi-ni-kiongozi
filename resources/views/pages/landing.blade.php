@@ -13,7 +13,7 @@
     </div>
     <div class="hero-visual reveal">
         <span class="sun-circle" aria-hidden="true"></span>
-        <figure class="hero-photo"><img src="{{ asset('images/community.jpg') }}" alt="Women and children gathered together, waving and smiling" fetchpriority="high"><figcaption>Illustrative community photography · Unsplash</figcaption></figure>
+        <figure class="hero-photo"><img src="{{ asset('images/community.jpg') }}" alt="Women and children gathered together, waving and smiling" width="1800" height="1202" fetchpriority="high" decoding="async"><figcaption>Illustrative community photography · Unsplash</figcaption></figure>
         <div class="photo-note"><span class="spark" aria-hidden="true">✳</span><span>Stronger voices.<br><strong>Stronger communities.</strong></span></div>
         <span class="orbit-text" aria-hidden="true">GROW • LEAD • GIVE BACK</span>
     </div>

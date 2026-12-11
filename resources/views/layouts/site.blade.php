@@ -7,8 +7,10 @@
     <title>@yield('title') | Mimi Ni Kiongozi</title>
     <meta name="description" content="@yield('description', 'Inspiring, equipping and empowering youth, women and children to lead with integrity and build caring communities.')">
     <link rel="icon" href="{{ asset('favicon.svg') }}" type="image/svg+xml">
-    <link rel="stylesheet" href="{{ asset('css/site.css') }}">
-    <script src="{{ asset('js/site.js') }}" defer></script>
+    <link rel="preload" href="{{ asset('fonts/poppins-400.ttf') }}" as="font" type="font/ttf" crossorigin>
+    <link rel="preload" href="{{ asset('fonts/poppins-600.ttf') }}" as="font" type="font/ttf" crossorigin>
+    <link rel="stylesheet" href="{{ asset('css/site.css') }}?v=2">
+    <script src="{{ asset('js/site.js') }}?v=2" defer></script>
 </head>
 <body class="@yield('body-class')">
 <a class="skip-link" href="#main">Skip to content</a>
